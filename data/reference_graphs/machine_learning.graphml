@@ -1,0 +1,2387 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d2" for="node" attr.name="added_at" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="linear_regression">
+      <data key="d0">linear regression</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.174971</data>
+    </node>
+    <node id="prediction_of_continuous_numeric_values">
+      <data key="d0">prediction of continuous numeric values</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175039</data>
+    </node>
+    <node id="linear_relationship">
+      <data key="d0">linear relationship</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175062</data>
+    </node>
+    <node id="feature">
+      <data key="d0">feature</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175069</data>
+    </node>
+    <node id="target">
+      <data key="d0">target</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175077</data>
+    </node>
+    <node id="weight">
+      <data key="d0">weight</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175091</data>
+    </node>
+    <node id="bias">
+      <data key="d0">bias</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175099</data>
+    </node>
+    <node id="prediction">
+      <data key="d0">prediction</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175107</data>
+    </node>
+    <node id="cost_function">
+      <data key="d0">cost function</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175135</data>
+    </node>
+    <node id="mean_squared_error">
+      <data key="d0">mean squared error</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175144</data>
+    </node>
+    <node id="input_matrix">
+      <data key="d0">input matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175163</data>
+    </node>
+    <node id="weight_vector">
+      <data key="d0">weight vector</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175170</data>
+    </node>
+    <node id="normal_equation">
+      <data key="d0">normal equation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175185</data>
+    </node>
+    <node id="learning_process">
+      <data key="d0">learning process</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175194</data>
+    </node>
+    <node id="gradient_descent">
+      <data key="d0">gradient descent</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175199</data>
+    </node>
+    <node id="matrix_inverse">
+      <data key="d0">matrix inverse</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175222</data>
+    </node>
+    <node id="matrix_transpose">
+      <data key="d0">matrix transpose</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175230</data>
+    </node>
+    <node id="learning_rate">
+      <data key="d0">learning rate</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175236</data>
+    </node>
+    <node id="gradient_of_cost_function">
+      <data key="d0">gradient of cost function</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175243</data>
+    </node>
+    <node id="logistic_regression">
+      <data key="d0">logistic regression</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175254</data>
+    </node>
+    <node id="feature_engineering">
+      <data key="d0">feature engineering</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175260</data>
+    </node>
+    <node id="multicollinearity">
+      <data key="d0">multicollinearity</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175267</data>
+    </node>
+    <node id="multiple_features">
+      <data key="d0">multiple features</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175274</data>
+    </node>
+    <node id="hyperplane">
+      <data key="d0">hyperplane</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175286</data>
+    </node>
+    <node id="straight_line">
+      <data key="d0">straight line</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175289</data>
+    </node>
+    <node id="interpretability">
+      <data key="d0">interpretability</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175306</data>
+    </node>
+    <node id="positive_weight">
+      <data key="d0">positive weight</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175313</data>
+    </node>
+    <node id="negative_weight">
+      <data key="d0">negative weight</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:03.175316</data>
+    </node>
+    <node id="feature_contradiction">
+      <data key="d0">feature contradiction</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.805949</data>
+    </node>
+    <node id="binary_outcome">
+      <data key="d0">binary outcome</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.805983</data>
+    </node>
+    <node id="feature_impact_analysis">
+      <data key="d0">feature impact analysis</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.805989</data>
+    </node>
+    <node id="python_implementation">
+      <data key="d0">python implementation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806000</data>
+    </node>
+    <node id="vector">
+      <data key="d0">vector</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806012</data>
+    </node>
+    <node id="linear_algebra">
+      <data key="d0">linear algebra</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806016</data>
+    </node>
+    <node id="neural_network">
+      <data key="d0">neural network</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806027</data>
+    </node>
+    <node id="vector_addition">
+      <data key="d0">vector addition</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806037</data>
+    </node>
+    <node id="scalar_multiplication">
+      <data key="d0">scalar multiplication</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806045</data>
+    </node>
+    <node id="magnitude">
+      <data key="d0">magnitude</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806051</data>
+    </node>
+    <node id="unit_vector">
+      <data key="d0">unit vector</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806058</data>
+    </node>
+    <node id="input_feature">
+      <data key="d0">input feature</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806070</data>
+    </node>
+    <node id="activation_vector">
+      <data key="d0">activation vector</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806073</data>
+    </node>
+    <node id="dot_product">
+      <data key="d0">dot product</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806078</data>
+    </node>
+    <node id="similarity_measurement">
+      <data key="d0">similarity measurement</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806094</data>
+    </node>
+    <node id="neuron_activation">
+      <data key="d0">neuron activation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806103</data>
+    </node>
+    <node id="neuron">
+      <data key="d0">neuron</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806108</data>
+    </node>
+    <node id="alignment">
+      <data key="d0">alignment</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806122</data>
+    </node>
+    <node id="matrix">
+      <data key="d0">matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806132</data>
+    </node>
+    <node id="matrix_addition">
+      <data key="d0">matrix addition</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806143</data>
+    </node>
+    <node id="matrix_multiplication">
+      <data key="d0">matrix multiplication</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806154</data>
+    </node>
+    <node id="transformation_composition">
+      <data key="d0">transformation composition</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806167</data>
+    </node>
+    <node id="weight_matrix">
+      <data key="d0">weight matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806172</data>
+    </node>
+    <node id="layer_transformation">
+      <data key="d0">layer transformation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806180</data>
+    </node>
+    <node id="neural_network_layer">
+      <data key="d0">neural network layer</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806475</data>
+    </node>
+    <node id="layer_output">
+      <data key="d0">layer output</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806487</data>
+    </node>
+    <node id="identity_matrix">
+      <data key="d0">identity matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806499</data>
+    </node>
+    <node id="square_matrix">
+      <data key="d0">square matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806512</data>
+    </node>
+    <node id="non_singular_matrix">
+      <data key="d0">non-singular matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806518</data>
+    </node>
+    <node id="rotation">
+      <data key="d0">rotation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806529</data>
+    </node>
+    <node id="scaling">
+      <data key="d0">scaling</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806535</data>
+    </node>
+    <node id="projection">
+      <data key="d0">projection</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:20.806541</data>
+    </node>
+    <node id="inverse_matrix">
+      <data key="d0">inverse matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.992889</data>
+    </node>
+    <node id="covariance_matrix">
+      <data key="d0">covariance matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993552</data>
+    </node>
+    <node id="normalization">
+      <data key="d0">normalization</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993613</data>
+    </node>
+    <node id="optimization">
+      <data key="d0">optimization</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993622</data>
+    </node>
+    <node id="determinant">
+      <data key="d0">determinant</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993629</data>
+    </node>
+    <node id="scalar">
+      <data key="d0">scalar</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993653</data>
+    </node>
+    <node id="linear_transformation">
+      <data key="d0">linear transformation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993658</data>
+    </node>
+    <node id="rank">
+      <data key="d0">rank</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993664</data>
+    </node>
+    <node id="linear_independence">
+      <data key="d0">linear independence</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993667</data>
+    </node>
+    <node id="low_rank_weight_matrix">
+      <data key="d0">low-rank weight matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993702</data>
+    </node>
+    <node id="compression">
+      <data key="d0">compression</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993711</data>
+    </node>
+    <node id="pruning">
+      <data key="d0">pruning</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993718</data>
+    </node>
+    <node id="basis">
+      <data key="d0">basis</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993726</data>
+    </node>
+    <node id="span">
+      <data key="d0">span</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993737</data>
+    </node>
+    <node id="coordinate_system">
+      <data key="d0">coordinate system</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993751</data>
+    </node>
+    <node id="independent_feature">
+      <data key="d0">independent feature</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993756</data>
+    </node>
+    <node id="learnable_pattern">
+      <data key="d0">learnable pattern</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993763</data>
+    </node>
+    <node id="orthogonality">
+      <data key="d0">orthogonality</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993768</data>
+    </node>
+    <node id="orthogonal_matrix">
+      <data key="d0">orthogonal matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993774</data>
+    </node>
+    <node id="reflection">
+      <data key="d0">reflection</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993785</data>
+    </node>
+    <node id="orthogonal_initialization">
+      <data key="d0">orthogonal initialization</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993790</data>
+    </node>
+    <node id="gradient_stability">
+      <data key="d0">gradient stability</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993797</data>
+    </node>
+    <node id="eigenvalue">
+      <data key="d0">eigenvalue</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993801</data>
+    </node>
+    <node id="eigen_decomposition">
+      <data key="d0">eigen decomposition</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993804</data>
+    </node>
+    <node id="eigenvector">
+      <data key="d0">eigenvector</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993808</data>
+    </node>
+    <node id="stability_analysis">
+      <data key="d0">stability analysis</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993828</data>
+    </node>
+    <node id="norm">
+      <data key="d0">norm</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993905</data>
+    </node>
+    <node id="attention">
+      <data key="d0">attention</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993914</data>
+    </node>
+    <node id="similarity">
+      <data key="d0">similarity</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993920</data>
+    </node>
+    <node id="feature_extraction">
+      <data key="d0">feature extraction</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993926</data>
+    </node>
+    <node id="l1_norm">
+      <data key="d0">l1 norm</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993932</data>
+    </node>
+    <node id="l2_norm">
+      <data key="d0">l2 norm</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993938</data>
+    </node>
+    <node id="euclidean_distance">
+      <data key="d0">euclidean distance</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993945</data>
+    </node>
+    <node id="l2_regularization">
+      <data key="d0">l2 regularization</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993952</data>
+    </node>
+    <node id="weight_decay">
+      <data key="d0">weight decay</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993958</data>
+    </node>
+    <node id="loss_function">
+      <data key="d0">loss function</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993964</data>
+    </node>
+    <node id="transpose">
+      <data key="d0">transpose</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993969</data>
+    </node>
+    <node id="symmetric_matrix">
+      <data key="d0">symmetric matrix</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993975</data>
+    </node>
+    <node id="training_stability">
+      <data key="d0">training stability</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.993994</data>
+    </node>
+    <node id="tensor">
+      <data key="d0">tensor</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994001</data>
+    </node>
+    <node id="rank_0_tensor">
+      <data key="d0">rank 0 tensor</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994212</data>
+    </node>
+    <node id="rank_1_tensor">
+      <data key="d0">rank 1 tensor</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994218</data>
+    </node>
+    <node id="rank_2_tensor">
+      <data key="d0">rank 2 tensor</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994223</data>
+    </node>
+    <node id="3d_tensor">
+      <data key="d0">3d tensor</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994227</data>
+    </node>
+    <node id="image_data">
+      <data key="d0">image data</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994233</data>
+    </node>
+    <node id="activation">
+      <data key="d0">activation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994239</data>
+    </node>
+    <node id="pytorch">
+      <data key="d0">pytorch</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994245</data>
+    </node>
+    <node id="tensorflow">
+      <data key="d0">tensorflow</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994250</data>
+    </node>
+    <node id="layer_weight">
+      <data key="d0">layer weight</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994260</data>
+    </node>
+    <node id="input">
+      <data key="d0">input</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994266</data>
+    </node>
+    <node id="decision_boundary">
+      <data key="d0">decision boundary</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994272</data>
+    </node>
+    <node id="transformation_stability">
+      <data key="d0">transformation stability</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994279</data>
+    </node>
+    <node id="feature_diversity">
+      <data key="d0">feature diversity</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994284</data>
+    </node>
+    <node id="feature_mode">
+      <data key="d0">feature mode</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994290</data>
+    </node>
+    <node id="regularization">
+      <data key="d0">regularization</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:08:42.994296</data>
+    </node>
+    <node id="vector_form">
+      <data key="d0">vector form</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:11.069697</data>
+    </node>
+    <node id="linear_regression_equation">
+      <data key="d0">linear regression equation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:11.069721</data>
+    </node>
+    <node id="weight_optimization">
+      <data key="d0">weight optimization</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:11.069731</data>
+    </node>
+    <node id="contradictory_features">
+      <data key="d0">contradictory features</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:11.069792</data>
+    </node>
+    <node id="house_price_prediction">
+      <data key="d0">house price prediction</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:11.069822</data>
+    </node>
+    <node id="square_footage">
+      <data key="d0">square footage</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:11.069827</data>
+    </node>
+    <node id="distance_from_city">
+      <data key="d0">distance from city</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:11.069832</data>
+    </node>
+    <node id="luxury_neighborhood_score">
+      <data key="d0">luxury neighborhood score</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:11.069837</data>
+    </node>
+    <node id="sigmoid">
+      <data key="d0">sigmoid</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407336</data>
+    </node>
+    <node id="probability">
+      <data key="d0">probability</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407374</data>
+    </node>
+    <node id="softmax">
+      <data key="d0">softmax</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407381</data>
+    </node>
+    <node id="ranked_probability">
+      <data key="d0">ranked probability</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407388</data>
+    </node>
+    <node id="binary_classification">
+      <data key="d0">binary classification</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407396</data>
+    </node>
+    <node id="multiclass_classification">
+      <data key="d0">multiclass classification</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407408</data>
+    </node>
+    <node id="machine_learning">
+      <data key="d0">machine learning</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407421</data>
+    </node>
+    <node id="module_1">
+      <data key="d0">module 1</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407428</data>
+    </node>
+    <node id="linear_model">
+      <data key="d0">linear model</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407439</data>
+    </node>
+    <node id="direction">
+      <data key="d0">direction</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407453</data>
+    </node>
+    <node id="module_2">
+      <data key="d0">module 2</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407484</data>
+    </node>
+    <node id="cosine_similarity">
+      <data key="d0">cosine similarity</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407489</data>
+    </node>
+    <node id="vector_norm">
+      <data key="d0">vector norm</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407496</data>
+    </node>
+    <node id="vector_projection">
+      <data key="d0">vector projection</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407513</data>
+    </node>
+    <node id="classification">
+      <data key="d0">classification</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407526</data>
+    </node>
+    <node id="k_nearest_neighbor">
+      <data key="d0">k-nearest neighbor</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407532</data>
+    </node>
+    <node id="clustering">
+      <data key="d0">clustering</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407539</data>
+    </node>
+    <node id="attention_score">
+      <data key="d0">attention score</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407545</data>
+    </node>
+    <node id="module_3">
+      <data key="d0">module 3</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407553</data>
+    </node>
+    <node id="inverse">
+      <data key="d0">inverse</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407573</data>
+    </node>
+    <node id="feature_space_transformation">
+      <data key="d0">feature space transformation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407591</data>
+    </node>
+    <node id="batch_data">
+      <data key="d0">batch data</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407608</data>
+    </node>
+    <node id="row_space">
+      <data key="d0">row space</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407619</data>
+    </node>
+    <node id="module_4">
+      <data key="d0">module 4</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407622</data>
+    </node>
+    <node id="column_space">
+      <data key="d0">column space</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407627</data>
+    </node>
+    <node id="null_space">
+      <data key="d0">null space</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407638</data>
+    </node>
+    <node id="solving_linear_system">
+      <data key="d0">solving linear system</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407645</data>
+    </node>
+    <node id="loss_minimization">
+      <data key="d0">loss minimization</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:30.407666</data>
+    </node>
+    <node id="pca">
+      <data key="d0">pca</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585230</data>
+    </node>
+    <node id="amount_of_stretching">
+      <data key="d0">amount of stretching</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585417</data>
+    </node>
+    <node id="dimensionality_reduction">
+      <data key="d0">dimensionality reduction</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585433</data>
+    </node>
+    <node id="data_compression">
+      <data key="d0">data compression</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585439</data>
+    </node>
+    <node id="feature_reduction">
+      <data key="d0">feature reduction</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585449</data>
+    </node>
+    <node id="preference_pattern">
+      <data key="d0">preference pattern</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585549</data>
+    </node>
+    <node id="strength_of_preference">
+      <data key="d0">strength of preference</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585587</data>
+    </node>
+    <node id="alignment_measurement">
+      <data key="d0">alignment measurement</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585598</data>
+    </node>
+    <node id="cosine_of_angle">
+      <data key="d0">cosine of angle</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585604</data>
+    </node>
+    <node id="geometric_interpretation_of_dot_product">
+      <data key="d0">geometric interpretation of dot product</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585610</data>
+    </node>
+    <node id="scoring">
+      <data key="d0">scoring</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585621</data>
+    </node>
+    <node id="recommendation">
+      <data key="d0">recommendation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585626</data>
+    </node>
+    <node id="user_vector">
+      <data key="d0">user vector</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585631</data>
+    </node>
+    <node id="item_vector">
+      <data key="d0">item vector</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585637</data>
+    </node>
+    <node id="decision_making">
+      <data key="d0">decision making</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:22:46.585709</data>
+    </node>
+    <node id="linear_score">
+      <data key="d0">linear score</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391345</data>
+    </node>
+    <node id="input_feature_vector">
+      <data key="d0">input feature vector</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391392</data>
+    </node>
+    <node id="bias_term">
+      <data key="d0">bias term</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391398</data>
+    </node>
+    <node id="training_data">
+      <data key="d0">training data</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391417</data>
+    </node>
+    <node id="sigmoid_activation">
+      <data key="d0">sigmoid activation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391439</data>
+    </node>
+    <node id="probability_output">
+      <data key="d0">probability output</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391474</data>
+    </node>
+    <node id="softmax_activation">
+      <data key="d0">softmax activation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391483</data>
+    </node>
+    <node id="logits">
+      <data key="d0">logits</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391488</data>
+    </node>
+    <node id="raw_scores">
+      <data key="d0">raw scores</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391494</data>
+    </node>
+    <node id="probability_distribution">
+      <data key="d0">probability distribution</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391500</data>
+    </node>
+    <node id="exponential_function">
+      <data key="d0">exponential function</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391509</data>
+    </node>
+    <node id="attention_mechanism">
+      <data key="d0">attention mechanism</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391514</data>
+    </node>
+    <node id="feature_scaling">
+      <data key="d0">feature scaling</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391530</data>
+    </node>
+    <node id="min_max_normalization">
+      <data key="d0">min-max normalization</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391535</data>
+    </node>
+    <node id="z_score_standardization">
+      <data key="d0">z-score standardization</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391541</data>
+    </node>
+    <node id="feature_mapping">
+      <data key="d0">feature mapping</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391555</data>
+    </node>
+    <node id="click_probability">
+      <data key="d0">click probability</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391882</data>
+    </node>
+    <node id="model_transferability">
+      <data key="d0">model transferability</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391895</data>
+    </node>
+    <node id="feature_order">
+      <data key="d0">feature order</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391898</data>
+    </node>
+    <node id="domain_context">
+      <data key="d0">domain context</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391907</data>
+    </node>
+    <node id="data_drift">
+      <data key="d0">data drift</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391911</data>
+    </node>
+    <node id="retraining">
+      <data key="d0">retraining</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391917</data>
+    </node>
+    <node id="fine_tuning">
+      <data key="d0">fine-tuning</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391922</data>
+    </node>
+    <node id="angle_between_vectors">
+      <data key="d0">angle between vectors</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:04.391945</data>
+    </node>
+    <node id="vector_magnitude">
+      <data key="d0">vector magnitude</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.469978</data>
+    </node>
+    <node id="scalar_projection">
+      <data key="d0">scalar projection</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.469985</data>
+    </node>
+    <node id="cosine">
+      <data key="d0">cosine</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.469993</data>
+    </node>
+    <node id="feature_vector_interpretation">
+      <data key="d0">feature vector interpretation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470004</data>
+    </node>
+    <node id="vector_importance">
+      <data key="d0">vector importance</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470009</data>
+    </node>
+    <node id="text_similarity">
+      <data key="d0">text similarity</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470028</data>
+    </node>
+    <node id="recommendation_system">
+      <data key="d0">recommendation system</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470034</data>
+    </node>
+    <node id="natural_language_processing">
+      <data key="d0">natural language processing</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470040</data>
+    </node>
+    <node id="line">
+      <data key="d0">line</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470089</data>
+    </node>
+    <node id="plane">
+      <data key="d0">plane</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470095</data>
+    </node>
+    <node id="feature_vector">
+      <data key="d0">feature vector</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470147</data>
+    </node>
+    <node id="linear_svm">
+      <data key="d0">linear svm</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470167</data>
+    </node>
+    <node id="nonlinear_svm">
+      <data key="d0">nonlinear svm</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470178</data>
+    </node>
+    <node id="kernel_trick">
+      <data key="d0">kernel trick</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470185</data>
+    </node>
+    <node id="nonlinear_boundary">
+      <data key="d0">nonlinear boundary</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470192</data>
+    </node>
+    <node id="decision_tree">
+      <data key="d0">decision tree</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470205</data>
+    </node>
+    <node id="axis_aligned_cut">
+      <data key="d0">axis-aligned cut</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470208</data>
+    </node>
+    <node id="number_of_features">
+      <data key="d0">number of features</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470217</data>
+    </node>
+    <node id="classification_space">
+      <data key="d0">classification space</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470220</data>
+    </node>
+    <node id="model_type">
+      <data key="d0">model type</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470225</data>
+    </node>
+    <node id="multi_class_classification">
+      <data key="d0">multi-class classification</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470246</data>
+    </node>
+    <node id="geometry_of_decisions">
+      <data key="d0">geometry of decisions</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:22.470277</data>
+    </node>
+    <node id="input_features">
+      <data key="d0">input features</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:40.407272</data>
+    </node>
+    <node id="composition_of_transformations">
+      <data key="d0">composition of transformations</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:40.407416</data>
+    </node>
+    <node id="bias_vector">
+      <data key="d0">bias vector</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:40.407465</data>
+    </node>
+    <node id="vector_space">
+      <data key="d0">vector space</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:40.407540</data>
+    </node>
+    <node id="richer_input_space">
+      <data key="d0">richer input space</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.728901</data>
+    </node>
+    <node id="linear_combination">
+      <data key="d0">linear combination</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.728970</data>
+    </node>
+    <node id="length_preservation">
+      <data key="d0">length preservation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729011</data>
+    </node>
+    <node id="angle_preservation">
+      <data key="d0">angle preservation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729016</data>
+    </node>
+    <node id="eigendecomposition">
+      <data key="d0">eigendecomposition</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729030</data>
+    </node>
+    <node id="space_stretching">
+      <data key="d0">space stretching</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729066</data>
+    </node>
+    <node id="space_compression">
+      <data key="d0">space compression</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729072</data>
+    </node>
+    <node id="similarity_computation">
+      <data key="d0">similarity computation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729089</data>
+    </node>
+    <node id="matrix_operation">
+      <data key="d0">matrix operation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729121</data>
+    </node>
+    <node id="tensor_rank">
+      <data key="d0">tensor rank</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729175</data>
+    </node>
+    <node id="input_representation">
+      <data key="d0">input representation</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729192</data>
+    </node>
+    <node id="linear_map">
+      <data key="d0">linear map</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729201</data>
+    </node>
+    <node id="decision_boundary_shift">
+      <data key="d0">decision boundary shift</data>
+      <data key="d1" />
+      <data key="d2">2026-04-07T12:23:59.729214</data>
+    </node>
+    <edge source="linear_regression" target="prediction_of_continuous_numeric_values">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="linear_regression" target="linear_relationship">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_regression" target="multiple_features">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_regression" target="straight_line">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_regression" target="hyperplane">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_regression" target="prediction">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="linear_regression" target="feature_impact_analysis">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="linear_regression" target="interpretability">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="linear_regression" target="weight">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_regression" target="bias">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_regression" target="feature">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_regression" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_regression" target="linear_model">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="feature" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="feature" target="prediction">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="feature" target="feature_impact_analysis">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="target" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="weight" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="weight" target="contradictory_features">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="bias" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="bias" target="decision_boundary">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="bias" target="decision_boundary_shift">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="prediction" target="weight">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="prediction" target="bias">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="prediction" target="feature">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="prediction" target="input_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="prediction" target="weight_vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="prediction" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="cost_function" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="mean_squared_error" target="cost_function">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="mean_squared_error" target="prediction">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="mean_squared_error" target="target">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="input_matrix" target="feature">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="input_matrix" target="vector_form">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="weight_vector" target="weight">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="weight_vector" target="vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="weight_vector" target="linear_model">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="weight_vector" target="training_data">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="weight_vector" target="optimization">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="weight_vector" target="decision_boundary">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="weight_vector" target="neuron">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="normal_equation" target="weight">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="normal_equation" target="learning_process">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="normal_equation" target="gradient_descent">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="normal_equation" target="matrix_inverse">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="normal_equation" target="matrix_transpose">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="normal_equation" target="weight_optimization">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="learning_process" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="gradient_descent" target="weight">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="gradient_descent" target="learning_process">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="gradient_descent" target="learning_rate">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="gradient_descent" target="gradient_of_cost_function">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="gradient_descent" target="weight_optimization">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="gradient_descent" target="solving_linear_system">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="gradient_descent" target="optimization">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="matrix_inverse" target="identity_matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="matrix_inverse" target="square_matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="matrix_inverse" target="non_singular_matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="matrix_transpose" target="matrix">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="gradient_of_cost_function" target="cost_function">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="logistic_regression" target="linear_regression">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="logistic_regression" target="binary_outcome">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="logistic_regression" target="sigmoid">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="logistic_regression" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="logistic_regression" target="linear_model">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="logistic_regression" target="hyperplane">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="feature_engineering" target="linear_regression">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="feature_engineering" target="matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="feature_engineering" target="input_feature_vector">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="multicollinearity" target="feature_engineering">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="multiple_features" target="feature">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="hyperplane" target="straight_line">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="hyperplane" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="hyperplane" target="plane">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="hyperplane" target="decision_boundary">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="straight_line" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="interpretability" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="positive_weight" target="negative_weight">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="positive_weight" target="weight">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="negative_weight" target="weight">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="feature_contradiction" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="feature_impact_analysis" target="feature">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="feature_impact_analysis" target="prediction">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="feature_impact_analysis" target="linear_regression">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="python_implementation" target="linear_regression">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="vector" target="linear_algebra">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="vector" target="neural_network">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="vector" target="scalar">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="vector" target="rank_1_tensor">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="vector" target="module_1">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="vector" target="feature">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="vector" target="direction">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="vector" target="magnitude">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="vector" target="dot_product">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="vector" target="input_features">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="vector" target="tensor">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="vector" target="input_representation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="vector" target="activation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="linear_algebra" target="neural_network">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="linear_algebra" target="machine_learning">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="neural_network" target="weight_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="neural_network" target="nonlinear_boundary">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="neural_network" target="tensor">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="vector_addition" target="vector">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="scalar_multiplication" target="vector">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="magnitude" target="vector">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="magnitude" target="strength_of_preference">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="unit_vector" target="magnitude">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="unit_vector" target="vector">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="input_feature" target="activation_vector">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="dot_product" target="linear_algebra">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="dot_product" target="vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="dot_product" target="similarity_measurement">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="dot_product" target="neuron_activation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="dot_product" target="module_1">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="dot_product" target="alignment">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="dot_product" target="alignment_measurement">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="dot_product" target="cosine_of_angle">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="dot_product" target="scoring">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="dot_product" target="linear_score">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="dot_product" target="vector_magnitude">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="dot_product" target="cosine">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="dot_product" target="cosine_similarity">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="neuron_activation" target="alignment">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="neuron_activation" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="neuron_activation" target="weight_vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="neuron" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="neuron" target="weight_vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="alignment" target="dot_product">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="matrix" target="linear_algebra">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="matrix" target="vector">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="matrix" target="rank_2_tensor">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="matrix" target="module_3">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="matrix" target="tensor">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="matrix" target="linear_map">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="matrix" target="layer_weight">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="matrix_addition" target="matrix">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="matrix_multiplication" target="matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="matrix_multiplication" target="dot_product">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="matrix_multiplication" target="transformation_composition">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="matrix_multiplication" target="module_3">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="matrix_multiplication" target="feature_space_transformation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="matrix_multiplication" target="linear_algebra">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="matrix_multiplication" target="composition_of_transformations">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="transformation_composition" target="matrix_multiplication">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="weight_matrix" target="matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="weight_matrix" target="layer_transformation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="layer_transformation" target="matrix_multiplication">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="neural_network_layer" target="weight_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="neural_network_layer" target="bias">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="neural_network_layer" target="eigenvalue">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="neural_network_layer" target="matrix_multiplication">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="neural_network_layer" target="bias_vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="layer_output" target="weight_matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="layer_output" target="bias">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="identity_matrix" target="matrix">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="identity_matrix" target="module_3">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="identity_matrix" target="linear_algebra">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="rotation" target="transformation_composition">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="scaling" target="transformation_composition">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="projection" target="transformation_composition">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="projection" target="dot_product">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="projection" target="norm">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="projection" target="vector">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="projection" target="module_2">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="projection" target="direction">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="projection" target="attention_mechanism">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="projection" target="similarity_computation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="projection" target="feature_extraction">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="inverse_matrix" target="covariance_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="inverse_matrix" target="linear_algebra">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="inverse_matrix" target="identity_matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="inverse_matrix" target="determinant">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="inverse_matrix" target="optimization">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="inverse_matrix" target="normalization">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="covariance_matrix" target="symmetric_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="normalization" target="inverse_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="optimization" target="inverse_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="optimization" target="weight_vector">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="determinant" target="matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="determinant" target="inverse_matrix">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="determinant" target="scalar">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="determinant" target="transformation_stability">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="determinant" target="linear_algebra">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="scalar" target="rank_0_tensor">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="scalar" target="tensor">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="linear_transformation" target="determinant">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="rank" target="linear_independence">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="rank" target="matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="rank" target="feature_diversity">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="rank" target="module_4">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="rank" target="linear_algebra">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="rank" target="independent_feature">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="linear_independence" target="basis">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="linear_independence" target="vector">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="linear_independence" target="linear_algebra">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="low_rank_weight_matrix" target="rank">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="low_rank_weight_matrix" target="compression">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="low_rank_weight_matrix" target="pruning">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="compression" target="low_rank_weight_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="pruning" target="low_rank_weight_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="basis" target="span">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="basis" target="linear_independence">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="basis" target="coordinate_system">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="basis" target="vector_space">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="basis" target="vector">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="span" target="vector">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="span" target="linear_combination">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="independent_feature" target="linear_independence">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="independent_feature" target="learnable_pattern">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="independent_feature" target="richer_input_space">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="orthogonality" target="dot_product">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="orthogonality" target="alignment">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="orthogonal_matrix" target="orthogonality">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="orthogonal_matrix" target="rotation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="orthogonal_matrix" target="reflection">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="orthogonal_matrix" target="transpose">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="orthogonal_matrix" target="identity_matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="orthogonal_matrix" target="length_preservation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="orthogonal_matrix" target="angle_preservation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="orthogonal_matrix" target="training_stability">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="orthogonal_initialization" target="orthogonal_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="orthogonal_initialization" target="gradient_stability">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="eigenvalue" target="eigen_decomposition">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="eigenvalue" target="scalar">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="eigenvalue" target="stability_analysis">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="eigenvalue" target="eigenvector">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="eigenvalue" target="amount_of_stretching">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="eigenvalue" target="eigendecomposition">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="eigenvalue" target="space_stretching">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="eigenvalue" target="space_compression">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="eigen_decomposition" target="matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="eigenvector" target="eigen_decomposition">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="eigenvector" target="linear_transformation">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="eigenvector" target="feature_mode">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="eigenvector" target="pca">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="eigenvector" target="eigendecomposition">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="eigenvector" target="matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="norm" target="regularization">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="attention" target="projection">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="similarity" target="projection">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="feature_extraction" target="projection">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="l1_norm" target="norm">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="l2_norm" target="norm">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="l2_norm" target="euclidean_distance">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="l2_regularization" target="l2_norm">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="weight_decay" target="l2_norm">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="weight_decay" target="l2_regularization">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="loss_function" target="norm">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="transpose" target="matrix">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="transpose" target="module_3">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="transpose" target="matrix_operation">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="symmetric_matrix" target="transpose">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="training_stability" target="orthogonal_matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="tensor" target="matrix">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="3d_tensor" target="matrix">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="image_data" target="3d_tensor">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="activation" target="tensor">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="pytorch" target="tensor">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="tensorflow" target="tensor">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="layer_weight" target="matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="input" target="vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="decision_boundary" target="module_2">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="decision_boundary" target="classification">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="decision_boundary" target="vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="decision_boundary" target="weight_vector">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="decision_boundary" target="bias">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="decision_boundary" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="vector_form" target="linear_regression_equation">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="linear_regression_equation" target="linear_regression">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="weight_optimization" target="learning_process">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="contradictory_features" target="multiple_features">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="house_price_prediction" target="linear_regression">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="square_footage" target="house_price_prediction">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="distance_from_city" target="house_price_prediction">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="luxury_neighborhood_score" target="house_price_prediction">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="sigmoid" target="probability">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="sigmoid" target="softmax">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="sigmoid" target="binary_classification">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="sigmoid" target="alignment">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="sigmoid" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="probability" target="decision_making">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="softmax" target="ranked_probability">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="softmax" target="multiclass_classification">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="softmax" target="alignment">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="softmax" target="probability">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="softmax" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="softmax" target="sigmoid">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="softmax" target="multi_class_classification">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="binary_classification" target="multiclass_classification">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="binary_classification" target="classification">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="module_1" target="linear_algebra">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="linear_model" target="module_1">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="linear_model" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_model" target="weight_vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="direction" target="vector">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="direction" target="preference_pattern">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="module_2" target="module_1">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="cosine_similarity" target="module_2">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="cosine_similarity" target="vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="cosine_similarity" target="dot_product">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="cosine_similarity" target="sigmoid">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="cosine_similarity" target="softmax">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="cosine_similarity" target="angle_between_vectors">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="cosine_similarity" target="vector_magnitude">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="cosine_similarity" target="text_similarity">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="cosine_similarity" target="recommendation_system">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="cosine_similarity" target="magnitude">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="vector_norm" target="module_2">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="vector_projection" target="dot_product">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="vector_projection" target="vector_norm">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="vector_projection" target="vector_magnitude">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="vector_projection" target="feature_vector_interpretation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="vector_projection" target="vector_importance">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="vector_projection" target="vector">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="classification" target="decision_boundary">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="classification" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="k_nearest_neighbor" target="cosine_similarity">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="clustering" target="cosine_similarity">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="attention_score" target="cosine_similarity">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="module_3" target="module_2">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="inverse" target="module_3">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="batch_data" target="matrix">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="row_space" target="module_4">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="module_4" target="module_3">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="column_space" target="module_4">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="null_space" target="module_4">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="solving_linear_system" target="module_4">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="solving_linear_system" target="rank">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="solving_linear_system" target="column_space">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="loss_minimization" target="gradient_descent">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="pca" target="eigenvector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="pca" target="eigenvalue">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="pca" target="dimensionality_reduction">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="pca" target="data_compression">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="pca" target="interpretability">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="pca" target="linear_algebra">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="dimensionality_reduction" target="feature_reduction">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="cosine_of_angle" target="geometric_interpretation_of_dot_product">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="geometric_interpretation_of_dot_product" target="dot_product">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="geometric_interpretation_of_dot_product" target="magnitude">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="geometric_interpretation_of_dot_product" target="cosine_of_angle">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="scoring" target="recommendation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="recommendation" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="recommendation" target="user_vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="recommendation" target="item_vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="user_vector" target="vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="item_vector" target="vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_score" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_score" target="weight_vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_score" target="input_feature_vector">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_score" target="bias_term">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_score" target="sigmoid_activation">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="input_feature_vector" target="linear_model">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="bias_term" target="linear_model">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="bias_term" target="training_data">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="sigmoid_activation" target="linear_score">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="sigmoid_activation" target="binary_classification">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="sigmoid_activation" target="probability_output">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="sigmoid_activation" target="softmax_activation">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="sigmoid_activation" target="linear_regression">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="softmax_activation" target="logits">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="softmax_activation" target="probability_distribution">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="softmax_activation" target="multiclass_classification">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="softmax_activation" target="exponential_function">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="softmax_activation" target="attention_mechanism">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="logits" target="raw_scores">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="feature_scaling" target="feature_engineering">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="feature_scaling" target="linear_model">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="min_max_normalization" target="feature_scaling">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="min_max_normalization" target="z_score_standardization">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="z_score_standardization" target="feature_scaling">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="feature_mapping" target="feature_engineering">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="feature_mapping" target="min_max_normalization">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="feature_mapping" target="dot_product">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="click_probability" target="sigmoid_activation">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="click_probability" target="dot_product">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="click_probability" target="bias_term">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="model_transferability" target="feature_order">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="model_transferability" target="feature_scaling">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="model_transferability" target="domain_context">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="data_drift" target="model_transferability">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="retraining" target="model_transferability">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="retraining" target="fine_tuning">
+      <data key="d3">contrasts</data>
+    </edge>
+    <edge source="fine_tuning" target="model_transferability">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="scalar_projection" target="vector_projection">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="scalar_projection" target="cosine">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="scalar_projection" target="vector_magnitude">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="text_similarity" target="natural_language_processing">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="line" target="decision_boundary">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="plane" target="decision_boundary">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="plane" target="line">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="feature_vector" target="dot_product">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_svm" target="hyperplane">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="linear_svm" target="linear_model">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="nonlinear_svm" target="linear_svm">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="nonlinear_svm" target="kernel_trick">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="kernel_trick" target="nonlinear_boundary">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="nonlinear_boundary" target="decision_boundary">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="decision_tree" target="axis_aligned_cut">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="axis_aligned_cut" target="decision_boundary">
+      <data key="d3">part_of</data>
+    </edge>
+    <edge source="number_of_features" target="classification_space">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="model_type" target="decision_boundary">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="multi_class_classification" target="binary_classification">
+      <data key="d3">extends</data>
+    </edge>
+    <edge source="geometry_of_decisions" target="vector_projection">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="geometry_of_decisions" target="dot_product">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="geometry_of_decisions" target="decision_boundary">
+      <data key="d3">uses</data>
+    </edge>
+    <edge source="input_features" target="activation_vector">
+      <data key="d3">equivalent_to</data>
+    </edge>
+    <edge source="richer_input_space" target="learnable_pattern">
+      <data key="d3">enables</data>
+    </edge>
+    <edge source="eigendecomposition" target="matrix">
+      <data key="d3">depends_on</data>
+    </edge>
+    <edge source="tensor_rank" target="tensor">
+      <data key="d3">part_of</data>
+    </edge>
+  </graph>
+</graphml>
