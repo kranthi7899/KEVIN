@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Local vector DB (regenerated)
+data/chroma_db/
+
+# Apple Notes export (re-ingest locally)
+data/notes/
+data/notes_manifest.json
+
+# OS / editor
+.DS_Store
+
+# Local Claude Code settings
+.claude/settings.local.json
